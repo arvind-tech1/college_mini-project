@@ -1,0 +1,144 @@
+/* Starability Slot Styles */
+.starability-slot {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    gap: 0.2rem;
+    margin-bottom: 1rem;
+}
+.starability-slot input[type="radio"] {
+    display: none;
+}
+.starability-slot label {
+    font-size: 2rem;
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+.starability-slot input[type="radio"]:checked ~ label,
+.starability-slot label:hover,
+.starability-slot label:hover ~ label {
+    color: #fe424d;
+}
+.starability-slot input[type="radio"]:checked ~ label {
+    color: #fe424d;
+}
+.starability-slot-display {
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+}
+.starability-slot-display .star {
+    font-size: 1.5rem;
+    color: #ccc;
+}
+.starability-slot-display .star.filled {
+    color: #fe424d;
+}
+.star-rating-label {
+    margin-left: 0.5rem;
+    font-size: 1rem;
+    color: #222;
+}
+body{
+    font-family: 'plus Jakarta sans', sans-serif !important;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+ .container{
+        flex:1;
+    }
+
+.navbar{
+    height:5 rem;
+     background-color: white;
+}
+.fa-compass{
+    color:#fe424d;
+    font-size:2 rem;
+}
+.nav-link{
+    color:#222222 !important;
+   
+}
+.f-info-links a{
+    text-decoration: none;
+    color: #222222 ;
+}
+.f-info-links a:hover{
+    text-decoration: underline;
+ 
+}
+.f-info-links ,
+.f-info-socials,
+.f-info-brand {
+   width: 100%;
+    display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.f-info-socials i{
+    font-size: 1.2rem;
+    margin-right:  1rem;
+}
+
+.f-info{
+    text-align: center;
+    height: 7rem;
+    background-color: #ebebeb;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+}
+/*cards*/
+.listing-card {
+    border: none !important;
+    margin-bottom: 2rem;
+}
+.card-img-top{
+   border-radius: 1rem !important;
+   width: 100% !important;
+   object-fit: cover !important;
+}
+.card-body{
+    padding:  0 !important;
+}
+.card-text{
+
+    font-weight: 400 !important;
+}
+/*card effects*/
+.card-img-overlay{
+    opacity: 0;
+}
+ .card-img-overlay:hover{
+    background-color: white;
+    opacity: 0.2;
+}
+/*new page*/
+.add-btn
+{
+    background-color: #fe424d !important;
+    border: none !important;
+}
+
+/*edit page*/
+.edit-btn{  
+    background-color: #fe424d !important;
+    border: none !important;
+}
+
+/*show page*/
+.show-img{
+    height: 30vh !important;
+}
+.btns{
+    display: flex;
+}
+.show-card{
+    padding-left: 0 ;
+    padding-right: 0;
+}
